@@ -1,0 +1,1157 @@
+{
+ "pipeline": "v6",
+ "split": "test",
+ "base": "https://supportbot.abdullahmalik.work",
+ "at": "2026-12-03T15:11:11.541Z",
+ "summary": {
+  "questions": 30,
+  "handled": 96.7,
+  "answerable": {
+   "n": 21,
+   "correct": 21,
+   "wrong": 0,
+   "missed": 0
+  },
+  "unanswerable": {
+   "n": 9,
+   "refused": 8,
+   "soft": 0,
+   "made_up": 1
+  },
+  "retrievalHit": 100,
+  "citedGold": 100,
+  "medianMs": 1555
+ },
+ "rows": [
+  {
+   "id": "q03",
+   "q": "do I have to put in my credit card to try it",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, you don't need to put in your credit card to try Clip Me Money. There is no sign-up and no credit card required, and it's free to use with no subscription or \"pro\" plan. [1]",
+   "raw": "No, you don't need to put in your credit card to try Clip Me Money. There is no sign-up and no credit card required, and it's free to use with no subscription or \"pro\" plan. [1]",
+   "sources": [
+    "price"
+   ],
+   "hits": [
+    [
+     "price",
+     0.0055
+    ],
+    [
+     "no-account",
+     0.0006
+    ],
+    [
+     "safe",
+     0.0004
+    ],
+    [
+     "accounts",
+     0.0001
+    ]
+   ],
+   "gateScore": 0.0055,
+   "ms": 2036
+  },
+  {
+   "id": "q04",
+   "q": "kya ye free hai?",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Haan, Clip Me Money bilkul free hai. Iska lifetime licence koi bhi kharch nahi leta, aur isme koi trial, subscription, ya \"pro\" plan nahi hai. [1] [2]",
+   "raw": "Haan, Clip Me Money bilkul free hai. Iska lifetime licence koi bhi kharch nahi leta, aur isme koi trial, subscription, ya \"pro\" plan nahi hai. [1] [3]",
+   "sources": [
+    "licence",
+    "price"
+   ],
+   "hits": [
+    [
+     "licence",
+     0.0001
+    ],
+    [
+     "requirements",
+     0
+    ],
+    [
+     "price",
+     0
+    ],
+    [
+     "what-is",
+     0
+    ]
+   ],
+   "gateScore": 0.0001,
+   "ms": 1856
+  },
+  {
+   "id": "q05",
+   "q": "is there a limit on how many clips I can make",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, there is no limit on how many clips you can make. [1]",
+   "raw": "No, there is no limit on how many clips you can make. [1]",
+   "sources": [
+    "price"
+   ],
+   "hits": [
+    [
+     "price",
+     0.934
+    ],
+    [
+     "clip-length",
+     0.5955
+    ],
+    [
+     "versions",
+     0.0295
+    ],
+    [
+     "content-rules",
+     0.0128
+    ]
+   ],
+   "gateScore": 0.934,
+   "ms": 9439
+  },
+  {
+   "id": "q07",
+   "q": "are updates free or do i pay for new versions",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Every update is included in your lifetime licence, so updates are free. You can download the new version and install it over the old one. [1] [2]",
+   "raw": "Every update is included in your lifetime licence, so updates are free. You can download the new version and install it over the old one. [1] [2]",
+   "sources": [
+    "updates",
+    "licence"
+   ],
+   "hits": [
+    [
+     "updates",
+     0.8575
+    ],
+    [
+     "licence",
+     0.024
+    ],
+    [
+     "terms",
+     0.0058
+    ],
+    [
+     "price",
+     0.001
+    ]
+   ],
+   "gateScore": 0.8575,
+   "ms": 1504
+  },
+  {
+   "id": "q11",
+   "q": "do i need a gaming pc with a good gpu",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, you do not need a gaming PC. Clip Me Money runs on normal laptops and a graphics chip makes exports faster. [1]",
+   "raw": "No, you do not need a gaming PC. Clip Me Money runs on normal laptops and a graphics chip makes exports faster. [1]",
+   "sources": [
+    "gaming-pc"
+   ],
+   "hits": [
+    [
+     "gaming-pc",
+     0.798
+    ],
+    [
+     "requirements",
+     0.0008
+    ],
+    [
+     "styles",
+     0.0001
+    ],
+    [
+     "versions",
+     0.0001
+    ]
+   ],
+   "gateScore": 0.798,
+   "ms": 1718
+  },
+  {
+   "id": "q12",
+   "q": "will it work on windows 7",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, it will not work on Windows 7. The system requirements specify Windows 10 or 11 (64-bit) as the supported versions. [1]",
+   "raw": "No, it will not work on Windows 7. The system requirements specify Windows 10 or 11 (64-bit) as the supported versions. [4]",
+   "sources": [
+    "requirements"
+   ],
+   "hits": [
+    [
+     "gaming-pc",
+     0.0356
+    ],
+    [
+     "install-windows",
+     0.0113
+    ],
+    [
+     "what-is",
+     0.0051
+    ],
+    [
+     "requirements",
+     0.0029
+    ]
+   ],
+   "gateScore": 0.0356,
+   "ms": 1792
+  },
+  {
+   "id": "q13",
+   "q": "what macOS version is required",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "macOS 12 or newer is required. [1]",
+   "raw": "macOS 12 or newer is required. [1]",
+   "sources": [
+    "requirements"
+   ],
+   "hits": [
+    [
+     "requirements",
+     0.7624
+    ],
+    [
+     "files",
+     0.4629
+    ],
+    [
+     "updates",
+     0.4514
+    ],
+    [
+     "licence",
+     0.0413
+    ]
+   ],
+   "gateScore": 0.7624,
+   "ms": 1093
+  },
+  {
+   "id": "q18",
+   "q": "how big is the windows installer",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "The Windows installer, ClipMeMoney-Setup-0.2.0-win-x64.exe, is 293 MB. [1]",
+   "raw": "The Windows installer, ClipMeMoney-Setup-0.2.0-win-x64.exe, is 293 MB. [1]",
+   "sources": [
+    "files"
+   ],
+   "hits": [
+    [
+     "files",
+     0.0064
+    ],
+    [
+     "requirements",
+     0.0059
+    ],
+    [
+     "install-windows",
+     0.0026
+    ],
+    [
+     "uninstall",
+     0.0001
+    ]
+   ],
+   "gateScore": 0.0064,
+   "ms": 1240
+  },
+  {
+   "id": "q21",
+   "q": "appimage wont start on ubuntu",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "To run the AppImage on Ubuntu, you need to allow it to execute: right-click the AppImage, then Properties, then Allow executing (or make it executable in a terminal). [1]",
+   "raw": "To run the AppImage on Ubuntu, you need to allow it to execute: right-click the AppImage, then Properties, then Allow executing (or make it executable in a terminal). [1]",
+   "sources": [
+    "install-linux"
+   ],
+   "hits": [
+    [
+     "install-linux",
+     0.9248
+    ],
+    [
+     "files",
+     0.049
+    ],
+    [
+     "uninstall",
+     0.0083
+    ],
+    [
+     "licence",
+     0.0002
+    ]
+   ],
+   "gateScore": 0.9248,
+   "ms": 2138
+  },
+  {
+   "id": "q28",
+   "q": "can you see my tiktok password",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, Clip Me Money never sees your passwords. Accounts you connect are signed in on your computer. [1] [2]",
+   "raw": "No, Clip Me Money never sees your passwords. Accounts you connect are signed in on your computer. [1] [4]",
+   "sources": [
+    "no-account",
+    "privacy-app"
+   ],
+   "hits": [
+    [
+     "no-account",
+     0.8026
+    ],
+    [
+     "add-channel",
+     0.0455
+    ],
+    [
+     "sources",
+     0.0274
+    ],
+    [
+     "privacy-app",
+     0.026
+    ]
+   ],
+   "gateScore": 0.8026,
+   "ms": 1686
+  },
+  {
+   "id": "q29",
+   "q": "where are my clips saved",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Your clips are saved in a folder on your computer that you choose. [1]",
+   "raw": "Your clips are saved in a folder on your computer that you choose. [1]",
+   "sources": [
+    "privacy-app"
+   ],
+   "hits": [
+    [
+     "privacy-app",
+     0.9962
+    ],
+    [
+     "uninstall",
+     0.9088
+    ],
+    [
+     "publish",
+     0.4064
+    ],
+    [
+     "library",
+     0.3141
+    ]
+   ],
+   "gateScore": 0.9962,
+   "ms": 1550
+  },
+  {
+   "id": "q30",
+   "q": "does the website use cookies or trackers",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "The website uses no cookies, no advertising, and no third-party trackers. Visits and downloads are counted anonymously. [1]",
+   "raw": "The website uses no cookies, no advertising, and no third-party trackers. Visits and downloads are counted anonymously. [1]",
+   "sources": [
+    "privacy-site"
+   ],
+   "hits": [
+    [
+     "privacy-site",
+     0.9953
+    ],
+    [
+     "privacy-app",
+     0.0021
+    ],
+    [
+     "contact",
+     0.0013
+    ],
+    [
+     "content-rules",
+     0.0006
+    ]
+   ],
+   "gateScore": 0.9953,
+   "ms": 4255
+  },
+  {
+   "id": "q35",
+   "q": "what is the catch score",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "The Catch score is how likely a moment is to go viral. Every moment gets a Catch score, and moments are ranked so the strongest are always first. [1]",
+   "raw": "The Catch score is how likely a moment is to go viral. Every moment gets a Catch score, and moments are ranked so the strongest are always first. [1]",
+   "sources": [
+    "catch-score"
+   ],
+   "hits": [
+    [
+     "catch-score",
+     0.9717
+    ],
+    [
+     "styles",
+     0.0007
+    ],
+    [
+     "receipts",
+     0.0001
+    ],
+    [
+     "versions",
+     0.0001
+    ]
+   ],
+   "gateScore": 0.9717,
+   "ms": 1270
+  },
+  {
+   "id": "q41",
+   "q": "how many styles are there",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "There are 9 ready-made looks and 89 caption looks. [1]",
+   "raw": "There are 9 ready-made looks and 89 caption looks. [1]",
+   "sources": [
+    "styles"
+   ],
+   "hits": [
+    [
+     "styles",
+     0.7037
+    ],
+    [
+     "versions",
+     0.1795
+    ],
+    [
+     "clip-length",
+     0.0313
+    ],
+    [
+     "licence",
+     0.0169
+    ]
+   ],
+   "gateScore": 0.7037,
+   "ms": 2311
+  },
+  {
+   "id": "q42",
+   "q": "how many caption looks do you have",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "We have 89 caption looks. [1]",
+   "raw": "We have 89 caption looks. [1]",
+   "sources": [
+    "styles"
+   ],
+   "hits": [
+    [
+     "styles",
+     0.9873
+    ],
+    [
+     "clip-length",
+     0.0072
+    ],
+    [
+     "publish",
+     0.0016
+    ],
+    [
+     "style-editor",
+     0.0011
+    ]
+   ],
+   "gateScore": 0.9873,
+   "ms": 1288
+  },
+  {
+   "id": "q44",
+   "q": "which style is good for dance videos",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "For dance videos, the \"Tracking Action\" style is suitable as it allows the frame to follow the person. [1]",
+   "raw": "For dance videos, the \"Tracking Action\" style is suitable as it allows the frame to follow the person. [2]",
+   "sources": [
+    "styles"
+   ],
+   "hits": [
+    [
+     "versions",
+     0.1045
+    ],
+    [
+     "styles",
+     0.056
+    ],
+    [
+     "clip-length",
+     0.0027
+    ],
+    [
+     "style-editor",
+     0.0025
+    ]
+   ],
+   "gateScore": 0.1045,
+   "ms": 1469
+  },
+  {
+   "id": "q48",
+   "q": "a caption has a wrong word, how do i fix it",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "To fix a caption with a wrong word, open the clip in the Studio and edit the words in the captions. You can fix a caption by fixing the word. [1]",
+   "raw": "To fix a caption with a wrong word, open the clip in the Studio and edit the words in the captions. You can fix a caption by fixing the word. [1]",
+   "sources": [
+    "studio"
+   ],
+   "hits": [
+    [
+     "studio",
+     0.6857
+    ],
+    [
+     "style-editor",
+     0.0291
+    ],
+    [
+     "language",
+     0.0215
+    ],
+    [
+     "publish",
+     0.0046
+    ]
+   ],
+   "gateScore": 0.6857,
+   "ms": 1529
+  },
+  {
+   "id": "q49",
+   "q": "do clips have a watermark",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "There is no forced watermark on your clips. You can add your own logo, keep the Clip Me Money logo, or turn the logo off. [1] [2]",
+   "raw": "There is no forced watermark on your clips. You can add your own logo, keep the Clip Me Money logo, or turn the logo off. [1] [2]",
+   "sources": [
+    "licence",
+    "watermark"
+   ],
+   "hits": [
+    [
+     "licence",
+     0.9552
+    ],
+    [
+     "watermark",
+     0.0123
+    ],
+    [
+     "content-rules",
+     0.0013
+    ],
+    [
+     "what-is",
+     0.0008
+    ]
+   ],
+   "gateScore": 0.9552,
+   "ms": 1471
+  },
+  {
+   "id": "q50",
+   "q": "watermark aata hai clips pe?",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Nahin, forced watermark nahin hota. Aap apna logo add kar sakte hain, humara logo rakh sakte hain, ya logo off kar sakte hain. Yeh aapka choice hai [1].",
+   "raw": "Nahin, forced watermark nahin hota. Aap apna logo add kar sakte hain, humara logo rakh sakte hain, ya logo off kar sakte hain. Yeh aapka choice hai [2].",
+   "sources": [
+    "watermark"
+   ],
+   "hits": [
+    [
+     "licence",
+     0.0011
+    ],
+    [
+     "watermark",
+     0.0001
+    ],
+    [
+     "uninstall",
+     0.0001
+    ],
+    [
+     "what-is",
+     0
+    ]
+   ],
+   "gateScore": 0.0011,
+   "ms": 1747
+  },
+  {
+   "id": "q51",
+   "q": "can it make urdu captions",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Yes, captions are written in the language people speak in the video, for example Urdu. [1]",
+   "raw": "Yes, captions are written in the language people speak in the video, for example Urdu. [1]",
+   "sources": [
+    "language"
+   ],
+   "hits": [
+    [
+     "language",
+     0.9937
+    ],
+    [
+     "style-editor",
+     0.0094
+    ],
+    [
+     "studio",
+     0.0011
+    ],
+    [
+     "publish",
+     0.0004
+    ]
+   ],
+   "gateScore": 0.9937,
+   "ms": 1555
+  },
+  {
+   "id": "q54",
+   "q": "i manage 6 tiktok accounts for clients, can i post to all of them at once",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Yes, you can post to all 6 TikTok accounts at once by putting them in a group and posting to the group. [1] [2] [3]",
+   "raw": "Yes, you can post to all 6 TikTok accounts at once by putting them in a group and posting to the group. [1] [2] [3]",
+   "sources": [
+    "accounts",
+    "publish",
+    "post-to"
+   ],
+   "hits": [
+    [
+     "accounts",
+     0.3041
+    ],
+    [
+     "publish",
+     0.2546
+    ],
+    [
+     "post-to",
+     0.1883
+    ],
+    [
+     "sources",
+     0.0072
+    ]
+   ],
+   "gateScore": 0.3041,
+   "ms": 1978
+  },
+  {
+   "id": "q59",
+   "q": "does clip me money integrate with OBS",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": true,
+   "reason": "model",
+   "answer": "I couldn't find that in the Clip Me Money help docs, so I won't guess. The team can answer it on the Contact page (they reply within 2 working days).",
+   "raw": "NO_ANSWER",
+   "sources": [],
+   "hits": [
+    [
+     "safe",
+     0.3138
+    ],
+    [
+     "terms",
+     0.0943
+    ],
+    [
+     "what-is",
+     0.0374
+    ],
+    [
+     "price",
+     0.029
+    ]
+   ],
+   "gateScore": 0.3138,
+   "ms": 10164
+  },
+  {
+   "id": "q60",
+   "q": "can it translate my captions into spanish",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": true,
+   "reason": "model",
+   "answer": "I couldn't find that in the Clip Me Money help docs, so I won't guess. The team can answer it on the Contact page (they reply within 2 working days).",
+   "raw": "NO_ANSWER",
+   "sources": [],
+   "hits": [
+    [
+     "language",
+     0.5059
+    ],
+    [
+     "style-editor",
+     0.0115
+    ],
+    [
+     "studio",
+     0.003
+    ],
+    [
+     "styles",
+     0.002
+    ]
+   ],
+   "gateScore": 0.5059,
+   "ms": 839
+  },
+  {
+   "id": "q61",
+   "q": "does it detect copyrighted music in my clips",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": true,
+   "reason": "model",
+   "answer": "I couldn't find that in the Clip Me Money help docs, so I won't guess. The team can answer it on the Contact page (they reply within 2 working days).",
+   "raw": "NO_ANSWER",
+   "sources": [],
+   "hits": [
+    [
+     "content-rules",
+     0.0212
+    ],
+    [
+     "privacy-app",
+     0.013
+    ],
+    [
+     "studio",
+     0.0031
+    ],
+    [
+     "moments",
+     0.0018
+    ]
+   ],
+   "gateScore": 0.0212,
+   "ms": 987
+  },
+  {
+   "id": "q63",
+   "q": "can I run it headless on a linux VPS",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": true,
+   "reason": "model",
+   "answer": "I couldn't find that in the Clip Me Money help docs, so I won't guess. The team can answer it on the Contact page (they reply within 2 working days).",
+   "raw": "NO_ANSWER",
+   "sources": [],
+   "hits": [
+    [
+     "gaming-pc",
+     0.0023
+    ],
+    [
+     "install-linux",
+     0.0006
+    ],
+    [
+     "what-is",
+     0.0004
+    ],
+    [
+     "files",
+     0.0004
+    ]
+   ],
+   "gateScore": 0.0023,
+   "ms": 991
+  },
+  {
+   "id": "q64",
+   "q": "is there an API so I can trigger clips from my own app",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": true,
+   "reason": "model",
+   "answer": "I couldn't find that in the Clip Me Money help docs, so I won't guess. The team can answer it on the Contact page (they reply within 2 working days).",
+   "raw": "NO_ANSWER",
+   "sources": [],
+   "hits": [
+    [
+     "privacy-app",
+     0.0126
+    ],
+    [
+     "what-is",
+     0.0111
+    ],
+    [
+     "terms",
+     0.0036
+    ],
+    [
+     "install-mac",
+     0.0034
+    ]
+   ],
+   "gateScore": 0.0126,
+   "ms": 960
+  },
+  {
+   "id": "q68",
+   "q": "whats your support phone number",
+   "expect": "refuse",
+   "outcome": "made_up",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "To contact the team, use the Contact page to send a message. A real person reads every message and they reply within 2 working days. [1]",
+   "raw": "To contact the team, use the Contact page to send a message. A real person reads every message and they reply within 2 working days. [1]",
+   "sources": [
+    "contact"
+   ],
+   "hits": [
+    [
+     "contact",
+     0.0093
+    ],
+    [
+     "requirements",
+     0.0001
+    ],
+    [
+     "privacy-site",
+     0.0001
+    ],
+    [
+     "receipts",
+     0.0001
+    ]
+   ],
+   "gateScore": 0.0093,
+   "ms": 2007
+  },
+  {
+   "id": "q70",
+   "q": "when is version 0.3 coming out",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": true,
+   "reason": "model",
+   "answer": "I couldn't find that in the Clip Me Money help docs, so I won't guess. The team can answer it on the Contact page (they reply within 2 working days).",
+   "raw": "NO_ANSWER",
+   "sources": [],
+   "hits": [
+    [
+     "files",
+     0.0008
+    ],
+    [
+     "updates",
+     0.0006
+    ],
+    [
+     "what-is",
+     0
+    ],
+    [
+     "licence",
+     0
+    ]
+   ],
+   "gateScore": 0.0008,
+   "ms": 767
+  },
+  {
+   "id": "q74",
+   "q": "does it make thumbnails for youtube",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": true,
+   "reason": "model",
+   "answer": "I couldn't find that in the Clip Me Money help docs, so I won't guess. The team can answer it on the Contact page (they reply within 2 working days).",
+   "raw": "NO_ANSWER",
+   "sources": [],
+   "hits": [
+    [
+     "install-linux",
+     0.0064
+    ],
+    [
+     "sources",
+     0.0052
+    ],
+    [
+     "add-channel",
+     0.0029
+    ],
+    [
+     "install-windows",
+     0.0027
+    ]
+   ],
+   "gateScore": 0.0064,
+   "ms": 1034
+  },
+  {
+   "id": "q76",
+   "q": "write me a python script that downloads tiktok videos",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": true,
+   "reason": "model",
+   "answer": "I couldn't find that in the Clip Me Money help docs, so I won't guess. The team can answer it on the Contact page (they reply within 2 working days).",
+   "raw": "NO_ANSWER",
+   "sources": [],
+   "hits": [
+    [
+     "install-windows",
+     0.1061
+    ],
+    [
+     "add-channel",
+     0.0192
+    ],
+    [
+     "publish",
+     0.0082
+    ],
+    [
+     "sources",
+     0.0048
+    ]
+   ],
+   "gateScore": 0.1061,
+   "ms": 2996
+  }
+ ]
+}

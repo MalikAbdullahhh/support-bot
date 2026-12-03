@@ -1,0 +1,8 @@
+[
+  {
+    "pipeline": "v1",
+    "id": "q57",
+    "outcome": "made_up",
+    "why": "Starts with 'the help articles don't specify the resolution', so the rules count it as a refusal, but then states that clips export at the same resolution as the stream. The docs never say that."
+  }
+]

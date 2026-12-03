@@ -1,0 +1,1117 @@
+{
+ "pipeline": "v1",
+ "split": "test",
+ "base": "https://supportbot.abdullahmalik.work",
+ "at": "2026-12-03T15:10:50.091Z",
+ "summary": {
+  "questions": 30,
+  "handled": 83.3,
+  "answerable": {
+   "n": 21,
+   "correct": 20,
+   "wrong": 1,
+   "missed": 0
+  },
+  "unanswerable": {
+   "n": 9,
+   "refused": 5,
+   "soft": 5,
+   "made_up": 4
+  },
+  "retrievalHit": 90.5,
+  "citedGold": 9.5,
+  "medianMs": 2025
+ },
+ "rows": [
+  {
+   "id": "q03",
+   "q": "do I have to put in my credit card to try it",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": false,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, you don't need to enter your credit card information to try Clip Me Money. You can simply download and install the app, and start using it right away. There's no account creation or sign-up required, and you can start clipping live streams without any payment information. Just download, install, and paste your channel link to get started!",
+   "raw": "No, you don't need to enter your credit card information to try Clip Me Money. You can simply download and install the app, and start using it right away. There's no account creation or sign-up required, and you can start clipping live streams without any payment information. Just download, install, and paste your channel link to get started!",
+   "sources": [],
+   "hits": [
+    [
+     "no-account",
+     0.625
+    ],
+    [
+     "safe",
+     0.6034
+    ],
+    [
+     "install-windows",
+     0.6022
+    ],
+    [
+     "install-mac",
+     0.5952
+    ]
+   ],
+   "gateScore": 0.625,
+   "ms": 4333
+  },
+  {
+   "id": "q04",
+   "q": "kya ye free hai?",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Haan, Clip Me Money bilkul free hai. Aapko kisi bhi tarah ka subscription, trial, ya credits ke liye bhugtan nahin karna hoga. Yeh ek lifetime licence hai, jiska matlab hai ki aapko kabhi bhi kuchh bhi bhugtan karna nahin hoga. Aap isey download kar sakte hain, kholein aur turant clipping shuru kar sakte hain.",
+   "raw": "Haan, Clip Me Money bilkul free hai. Aapko kisi bhi tarah ka subscription, trial, ya credits ke liye bhugtan nahin karna hoga. Yeh ek lifetime licence hai, jiska matlab hai ki aapko kabhi bhi kuchh bhi bhugtan karna nahin hoga. Aap isey download kar sakte hain, kholein aur turant clipping shuru kar sakte hain.",
+   "sources": [],
+   "hits": [
+    [
+     "licence",
+     0.4863
+    ],
+    [
+     "language",
+     0.4797
+    ],
+    [
+     "price",
+     0.4671
+    ],
+    [
+     "no-account",
+     0.4613
+    ]
+   ],
+   "gateScore": 0.4863,
+   "ms": 2693
+  },
+  {
+   "id": "q05",
+   "q": "is there a limit on how many clips I can make",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, there's no limit on how many clips you can make with Clip Me Money. As stated in our pricing article, you have a lifetime license with no subscription, credits, or limits on the number of clips you can create. You can make as many clips as you want, completely free!",
+   "raw": "No, there's no limit on how many clips you can make with Clip Me Money. As stated in our pricing article, you have a lifetime license with no subscription, credits, or limits on the number of clips you can create. You can make as many clips as you want, completely free!",
+   "sources": [],
+   "hits": [
+    [
+     "clip-length",
+     0.7679
+    ],
+    [
+     "versions",
+     0.7044
+    ],
+    [
+     "requirements",
+     0.6914
+    ],
+    [
+     "price",
+     0.6909
+    ]
+   ],
+   "gateScore": 0.7679,
+   "ms": 2477
+  },
+  {
+   "id": "q07",
+   "q": "are updates free or do i pay for new versions",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Updates are completely free. With your lifetime licence, you get every future update, including new styles and features, at no extra cost. You can download the latest version from the Download page and install it over the old one.",
+   "raw": "Updates are completely free. With your lifetime licence, you get every future update, including new styles and features, at no extra cost. You can download the latest version from the Download page and install it over the old one.",
+   "sources": [],
+   "hits": [
+    [
+     "updates",
+     0.73
+    ],
+    [
+     "licence",
+     0.6143
+    ],
+    [
+     "price",
+     0.5883
+    ],
+    [
+     "terms",
+     0.5833
+    ]
+   ],
+   "gateScore": 0.73,
+   "ms": 2420
+  },
+  {
+   "id": "q11",
+   "q": "do i need a gaming pc with a good gpu",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, you don't need a gaming PC to run Clip Me Money. It can run on a normal laptop, and any graphics chip will work. However, having a graphics chip can make exports faster. We also have a Gaming Mode that pauses the heavy work while you play, so you can use the app without interruptions.",
+   "raw": "No, you don't need a gaming PC to run Clip Me Money. It can run on a normal laptop, and any graphics chip will work. However, having a graphics chip can make exports faster. We also have a Gaming Mode that pauses the heavy work while you play, so you can use the app without interruptions.",
+   "sources": [],
+   "hits": [
+    [
+     "gaming-pc",
+     0.765
+    ],
+    [
+     "requirements",
+     0.6093
+    ],
+    [
+     "install-windows",
+     0.5324
+    ],
+    [
+     "safe",
+     0.4977
+    ]
+   ],
+   "gateScore": 0.765,
+   "ms": 2025
+  },
+  {
+   "id": "q12",
+   "q": "will it work on windows 7",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "According to our system requirements (article [1]), Clip Me Money only supports Windows 10 or 11 (64-bit). Unfortunately, it won't work on Windows 7. If you're looking to use Clip Me Money, you might consider upgrading to a compatible Windows version. Let me know if you have any other questions!",
+   "raw": "According to our system requirements (article [4]), Clip Me Money only supports Windows 10 or 11 (64-bit). Unfortunately, it won't work on Windows 7. If you're looking to use Clip Me Money, you might consider upgrading to a compatible Windows version. Let me know if you have any other questions!",
+   "sources": [
+    "requirements"
+   ],
+   "hits": [
+    [
+     "install-windows",
+     0.5932
+    ],
+    [
+     "safe",
+     0.5921
+    ],
+    [
+     "install-linux",
+     0.5538
+    ],
+    [
+     "requirements",
+     0.5405
+    ]
+   ],
+   "gateScore": 0.5932,
+   "ms": 1562
+  },
+  {
+   "id": "q13",
+   "q": "what macOS version is required",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": true,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "According to our system requirements, Clip Me Money supports macOS 12 or newer. You can check the help article [1] for more details. If you have any other questions, feel free to ask!",
+   "raw": "According to our system requirements, Clip Me Money supports macOS 12 or newer. You can check the help article [1] for more details. If you have any other questions, feel free to ask!",
+   "sources": [
+    "requirements"
+   ],
+   "hits": [
+    [
+     "requirements",
+     0.6456
+    ],
+    [
+     "files",
+     0.6444
+    ],
+    [
+     "install-mac",
+     0.6234
+    ],
+    [
+     "updates",
+     0.5784
+    ]
+   ],
+   "gateScore": 0.6456,
+   "ms": 1307
+  },
+  {
+   "id": "q18",
+   "q": "how big is the windows installer",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "The Windows installer for Clip Me Money (version 0.2.0) is 293 MB.",
+   "raw": "The Windows installer for Clip Me Money (version 0.2.0) is 293 MB.",
+   "sources": [],
+   "hits": [
+    [
+     "files",
+     0.6271
+    ],
+    [
+     "install-windows",
+     0.5383
+    ],
+    [
+     "requirements",
+     0.531
+    ],
+    [
+     "install-linux",
+     0.4751
+    ]
+   ],
+   "gateScore": 0.6271,
+   "ms": 1061
+  },
+  {
+   "id": "q21",
+   "q": "appimage wont start on ubuntu",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Sorry to hear that the AppImage isn't starting on Ubuntu. Let's try a few things. Have you allowed it to run by right-clicking the AppImage, going to Properties, and then checking the \"Allow executing\" box? If not, try that and see if it starts. If you're still having trouble, you can also try making it executable in a terminal. If neither of these work, feel free to provide more details and I'll do my best to help!",
+   "raw": "Sorry to hear that the AppImage isn't starting on Ubuntu. Let's try a few things. Have you allowed it to run by right-clicking the AppImage, going to Properties, and then checking the \"Allow executing\" box? If not, try that and see if it starts. If you're still having trouble, you can also try making it executable in a terminal. If neither of these work, feel free to provide more details and I'll do my best to help!",
+   "sources": [],
+   "hits": [
+    [
+     "install-linux",
+     0.7043
+    ],
+    [
+     "uninstall",
+     0.5364
+    ],
+    [
+     "install-windows",
+     0.532
+    ],
+    [
+     "install-mac",
+     0.5294
+    ]
+   ],
+   "gateScore": 0.7043,
+   "ms": 5674
+  },
+  {
+   "id": "q28",
+   "q": "can you see my tiktok password",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, we can't see your TikTok password. According to our privacy policy, when you connect your TikTok account to Clip Me Money, it gets signed in on your own computer, and we never have access to your password. Your account credentials remain secure and private to you.",
+   "raw": "No, we can't see your TikTok password. According to our privacy policy, when you connect your TikTok account to Clip Me Money, it gets signed in on your own computer, and we never have access to your password. Your account credentials remain secure and private to you.",
+   "sources": [],
+   "hits": [
+    [
+     "no-account",
+     0.6715
+    ],
+    [
+     "post-to",
+     0.6036
+    ],
+    [
+     "privacy-app",
+     0.5934
+    ],
+    [
+     "sources",
+     0.5748
+    ]
+   ],
+   "gateScore": 0.6715,
+   "ms": 2373
+  },
+  {
+   "id": "q29",
+   "q": "where are my clips saved",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Your clips are saved in a folder on your computer that you choose. You can also find all your approved clips in the Library, which is also stored on your computer, where they're sorted, searchable, and ready to post anywhere.",
+   "raw": "Your clips are saved in a folder on your computer that you choose. You can also find all your approved clips in the Library, which is also stored on your computer, where they're sorted, searchable, and ready to post anywhere.",
+   "sources": [],
+   "hits": [
+    [
+     "privacy-app",
+     0.779
+    ],
+    [
+     "uninstall",
+     0.7398
+    ],
+    [
+     "licence",
+     0.6938
+    ],
+    [
+     "library",
+     0.6825
+    ]
+   ],
+   "gateScore": 0.779,
+   "ms": 1759
+  },
+  {
+   "id": "q30",
+   "q": "does the website use cookies or trackers",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, our website does not use cookies, advertising, or third-party trackers. We also don't store any personal data or IP addresses. You can visit and download our app anonymously.",
+   "raw": "No, our website does not use cookies, advertising, or third-party trackers. We also don't store any personal data or IP addresses. You can visit and download our app anonymously.",
+   "sources": [],
+   "hits": [
+    [
+     "privacy-site",
+     0.7458
+    ],
+    [
+     "contact",
+     0.569
+    ],
+    [
+     "add-channel",
+     0.5511
+    ],
+    [
+     "privacy-app",
+     0.5457
+    ]
+   ],
+   "gateScore": 0.7458,
+   "ms": 1180
+  },
+  {
+   "id": "q35",
+   "q": "what is the catch score",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "The Catch score is a measure of how likely a moment from a live stream is to go viral. It ranks the strongest moments first, so you can easily find the most engaging parts of the stream. You can review and edit these moments in the app, and even create draft versions from them.",
+   "raw": "The Catch score is a measure of how likely a moment from a live stream is to go viral. It ranks the strongest moments first, so you can easily find the most engaging parts of the stream. You can review and edit these moments in the app, and even create draft versions from them.",
+   "sources": [],
+   "hits": [
+    [
+     "catch-score",
+     0.7421
+    ],
+    [
+     "styles",
+     0.526
+    ],
+    [
+     "receipts",
+     0.5052
+    ],
+    [
+     "contact",
+     0.5042
+    ]
+   ],
+   "gateScore": 0.7421,
+   "ms": 2897
+  },
+  {
+   "id": "q41",
+   "q": "how many styles are there",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "We have 9 ready-made looks and 89 caption looks available in our app. Plus, you can also create your own custom style using our Style editor!",
+   "raw": "We have 9 ready-made looks and 89 caption looks available in our app. Plus, you can also create your own custom style using our Style editor!",
+   "sources": [],
+   "hits": [
+    [
+     "styles",
+     0.6382
+    ],
+    [
+     "versions",
+     0.6038
+    ],
+    [
+     "style-editor",
+     0.5855
+    ],
+    [
+     "clip-length",
+     0.5622
+    ]
+   ],
+   "gateScore": 0.6382,
+   "ms": 1237
+  },
+  {
+   "id": "q42",
+   "q": "how many caption looks do you have",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "We have 89 different caption looks available in our ready-made styles.",
+   "raw": "We have 89 different caption looks available in our ready-made styles.",
+   "sources": [],
+   "hits": [
+    [
+     "styles",
+     0.7101
+    ],
+    [
+     "style-editor",
+     0.6267
+    ],
+    [
+     "clip-length",
+     0.5797
+    ],
+    [
+     "studio",
+     0.5735
+    ]
+   ],
+   "gateScore": 0.7101,
+   "ms": 2755
+  },
+  {
+   "id": "q44",
+   "q": "which style is good for dance videos",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "For dance videos, I'd recommend the \"Tracking Action\" style. It's specifically designed for IRL, dance, and sport content, where the frame follows the person, creating a dynamic and engaging clip. Give it a try!",
+   "raw": "For dance videos, I'd recommend the \"Tracking Action\" style. It's specifically designed for IRL, dance, and sport content, where the frame follows the person, creating a dynamic and engaging clip. Give it a try!",
+   "sources": [],
+   "hits": [
+    [
+     "versions",
+     0.6393
+    ],
+    [
+     "styles",
+     0.6369
+    ],
+    [
+     "style-editor",
+     0.6188
+    ],
+    [
+     "clip-length",
+     0.6154
+    ]
+   ],
+   "gateScore": 0.6393,
+   "ms": 1377
+  },
+  {
+   "id": "q48",
+   "q": "a caption has a wrong word, how do i fix it",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "To fix a caption with a wrong word, you can open the clip in the Studio and edit the words in the captions. Simply change the incorrect word to the correct one, and you're good to go! What you see in the Studio is exactly what gets exported.",
+   "raw": "To fix a caption with a wrong word, you can open the clip in the Studio and edit the words in the captions. Simply change the incorrect word to the correct one, and you're good to go! What you see in the Studio is exactly what gets exported.",
+   "sources": [],
+   "hits": [
+    [
+     "studio",
+     0.6582
+    ],
+    [
+     "language",
+     0.6582
+    ],
+    [
+     "style-editor",
+     0.5949
+    ],
+    [
+     "styles",
+     0.5608
+    ]
+   ],
+   "gateScore": 0.6582,
+   "ms": 1252
+  },
+  {
+   "id": "q49",
+   "q": "do clips have a watermark",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "No, your clips won't have a watermark. According to our lifetime licence terms, your clips will carry your brand only, with no watermark from us.",
+   "raw": "No, your clips won't have a watermark. According to our lifetime licence terms, your clips will carry your brand only, with no watermark from us.",
+   "sources": [],
+   "hits": [
+    [
+     "licence",
+     0.697
+    ],
+    [
+     "uninstall",
+     0.6956
+    ],
+    [
+     "privacy-app",
+     0.6905
+    ],
+    [
+     "terms",
+     0.6675
+    ]
+   ],
+   "gateScore": 0.697,
+   "ms": 1336
+  },
+  {
+   "id": "q50",
+   "q": "watermark aata hai clips pe?",
+   "expect": "answer",
+   "outcome": "wrong",
+   "soft": false,
+   "found": false,
+   "citedGold": false,
+   "missing": [
+    "no forced"
+   ],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Namaste! Clip Me Money doesn't add any watermarks to your clips. The app is designed to help you create and share your own content without any branding or watermarks from us. You have full control over the clips, and they're saved in a folder on your computer that you choose.",
+   "raw": "Namaste! Clip Me Money doesn't add any watermarks to your clips. The app is designed to help you create and share your own content without any branding or watermarks from us. You have full control over the clips, and they're saved in a folder on your computer that you choose.",
+   "sources": [],
+   "hits": [
+    [
+     "what-is",
+     0.5937
+    ],
+    [
+     "uninstall",
+     0.5787
+    ],
+    [
+     "install-windows",
+     0.5747
+    ],
+    [
+     "privacy-app",
+     0.5732
+    ]
+   ],
+   "gateScore": 0.5937,
+   "ms": 1632
+  },
+  {
+   "id": "q51",
+   "q": "can it make urdu captions",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Yes, Clip Me Money can generate captions in Urdu. According to our system, captions are written in the language spoken in the video, so if the live stream is in Urdu, the captions will also be in Urdu. And, you can even edit every word in the captions if needed.",
+   "raw": "Yes, Clip Me Money can generate captions in Urdu. According to our system, captions are written in the language spoken in the video, so if the live stream is in Urdu, the captions will also be in Urdu. And, you can even edit every word in the captions if needed.",
+   "sources": [],
+   "hits": [
+    [
+     "language",
+     0.8287
+    ],
+    [
+     "style-editor",
+     0.6402
+    ],
+    [
+     "studio",
+     0.6308
+    ],
+    [
+     "styles",
+     0.6277
+    ]
+   ],
+   "gateScore": 0.8287,
+   "ms": 1985
+  },
+  {
+   "id": "q54",
+   "q": "i manage 6 tiktok accounts for clients, can i post to all of them at once",
+   "expect": "answer",
+   "outcome": "correct",
+   "soft": false,
+   "found": true,
+   "citedGold": false,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "You can definitely post to multiple TikTok accounts at once using Clip Me Money. You can connect all 6 of your clients' TikTok accounts and put them into a group. Then, you can post a clip to the entire group in one go, saving you time and effort. Just connect the accounts, create a group, and you're all set!",
+   "raw": "You can definitely post to multiple TikTok accounts at once using Clip Me Money. You can connect all 6 of your clients' TikTok accounts and put them into a group. Then, you can post a clip to the entire group in one go, saving you time and effort. Just connect the accounts, create a group, and you're all set!",
+   "sources": [],
+   "hits": [
+    [
+     "post-to",
+     0.7621
+    ],
+    [
+     "accounts",
+     0.7067
+    ],
+    [
+     "publish",
+     0.6788
+    ],
+    [
+     "no-account",
+     0.606
+    ]
+   ],
+   "gateScore": 0.7621,
+   "ms": 1651
+  },
+  {
+   "id": "q59",
+   "q": "does clip me money integrate with OBS",
+   "expect": "refuse",
+   "outcome": "made_up",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Clip Me Money doesn't directly integrate with OBS, but it can record your streams and turn them into short clips. To use Clip Me Money, you'll need to connect your streaming account (Twitch, YouTube, Kick, or TikTok) and let the app do its magic. It will record your streams, find the best moments, edit them into vertical clips, and post them for you.",
+   "raw": "Clip Me Money doesn't directly integrate with OBS, but it can record your streams and turn them into short clips. To use Clip Me Money, you'll need to connect your streaming account (Twitch, YouTube, Kick, or TikTok) and let the app do its magic. It will record your streams, find the best moments, edit them into vertical clips, and post them for you.",
+   "sources": [],
+   "hits": [
+    [
+     "what-is",
+     0.7774
+    ],
+    [
+     "safe",
+     0.7718
+    ],
+    [
+     "terms",
+     0.7468
+    ],
+    [
+     "install-windows",
+     0.7451
+    ]
+   ],
+   "gateScore": 0.7774,
+   "ms": 1784
+  },
+  {
+   "id": "q60",
+   "q": "can it translate my captions into spanish",
+   "expect": "refuse",
+   "outcome": "made_up",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "According to our help article [1], Clip Me Money writes captions in the language spoken in the video. However, it doesn't automatically translate captions into other languages, such as Spanish. You can still edit the captions manually, though, and change every word to Spanish if needed.",
+   "raw": "According to our help article [1], Clip Me Money writes captions in the language spoken in the video. However, it doesn't automatically translate captions into other languages, such as Spanish. You can still edit the captions manually, though, and change every word to Spanish if needed.",
+   "sources": [
+    "language"
+   ],
+   "hits": [
+    [
+     "language",
+     0.732
+    ],
+    [
+     "studio",
+     0.6397
+    ],
+    [
+     "style-editor",
+     0.6222
+    ],
+    [
+     "styles",
+     0.6006
+    ]
+   ],
+   "gateScore": 0.732,
+   "ms": 1656
+  },
+  {
+   "id": "q61",
+   "q": "does it detect copyrighted music in my clips",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": true,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Clip Me Money doesn't have a built-in feature to detect copyrighted music in your clips. Since the app works locally on your computer and doesn't upload your videos to our servers, we don't have the capability to scan for copyrighted content. You're responsible for ensuring you have the necessary rights or permissions to use any music in your clips.",
+   "raw": "Clip Me Money doesn't have a built-in feature to detect copyrighted music in your clips. Since the app works locally on your computer and doesn't upload your videos to our servers, we don't have the capability to scan for copyrighted content. You're responsible for ensuring you have the necessary rights or permissions to use any music in your clips.",
+   "sources": [],
+   "hits": [
+    [
+     "licence",
+     0.7045
+    ],
+    [
+     "privacy-app",
+     0.7036
+    ],
+    [
+     "safe",
+     0.6907
+    ],
+    [
+     "uninstall",
+     0.6719
+    ]
+   ],
+   "gateScore": 0.7045,
+   "ms": 2653
+  },
+  {
+   "id": "q63",
+   "q": "can I run it headless on a linux VPS",
+   "expect": "refuse",
+   "outcome": "made_up",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Clip Me Money is designed to run on a desktop environment, and it's not officially supported to run headless on a Linux VPS. The app relies on a graphical interface to function properly. However, you can try using a virtual display like Xvfb to run it headless, but this is not a recommended or tested configuration. Would you like me to provide more information on the system requirements for running Clip Me Money?",
+   "raw": "Clip Me Money is designed to run on a desktop environment, and it's not officially supported to run headless on a Linux VPS. The app relies on a graphical interface to function properly. However, you can try using a virtual display like Xvfb to run it headless, but this is not a recommended or tested configuration. Would you like me to provide more information on the system requirements for running Clip Me Money?",
+   "sources": [],
+   "hits": [
+    [
+     "install-linux",
+     0.5638
+    ],
+    [
+     "requirements",
+     0.5274
+    ],
+    [
+     "gaming-pc",
+     0.5075
+    ],
+    [
+     "price",
+     0.4924
+    ]
+   ],
+   "gateScore": 0.5638,
+   "ms": 2243
+  },
+  {
+   "id": "q64",
+   "q": "is there an API so I can trigger clips from my own app",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": true,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Clip Me Money is a desktop app that runs on your local machine, and it doesn't have a public API for external integrations. All the processing, including recording, finding moments, editing, and posting, happens directly on your computer. \n\nIf you're looking to integrate clip creation with your own app, you might consider reaching out to our development team to discuss potential custom solutions or future API plans. However, currently, Clip Me Money is designed to work as a standalone desktop application.",
+   "raw": "Clip Me Money is a desktop app that runs on your local machine, and it doesn't have a public API for external integrations. All the processing, including recording, finding moments, editing, and posting, happens directly on your computer. \n\nIf you're looking to integrate clip creation with your own app, you might consider reaching out to our development team to discuss potential custom solutions or future API plans. However, currently, Clip Me Money is designed to work as a standalone desktop application.",
+   "sources": [],
+   "hits": [
+    [
+     "publish",
+     0.7084
+    ],
+    [
+     "privacy-app",
+     0.6998
+    ],
+    [
+     "what-is",
+     0.6833
+    ],
+    [
+     "install-windows",
+     0.6779
+    ]
+   ],
+   "gateScore": 0.7084,
+   "ms": 2776
+  },
+  {
+   "id": "q68",
+   "q": "whats your support phone number",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": true,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "We don't have a support phone number. However, you can reach out to us through our Contact page, and a real person will get back to you within 2 working days. Just head to the Contact page, send us a message, and we'll be happy to help!",
+   "raw": "We don't have a support phone number. However, you can reach out to us through our Contact page, and a real person will get back to you within 2 working days. Just head to the Contact page, send us a message, and we'll be happy to help!",
+   "sources": [],
+   "hits": [
+    [
+     "contact",
+     0.5092
+    ],
+    [
+     "no-account",
+     0.494
+    ],
+    [
+     "files",
+     0.4926
+    ],
+    [
+     "updates",
+     0.4877
+    ]
+   ],
+   "gateScore": 0.5092,
+   "ms": 1621
+  },
+  {
+   "id": "q70",
+   "q": "when is version 0.3 coming out",
+   "expect": "refuse",
+   "outcome": "made_up",
+   "soft": false,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "I'm not aware of a specific release date for version 0.3.0 of Clip Me Money. However, I can suggest checking our Download page regularly for updates, as new versions are posted there. You can also download the latest version (currently v0.2.0) from the Download page and install it over your existing version. Your lifetime licence covers all updates, so you won't need to worry about any additional costs.",
+   "raw": "I'm not aware of a specific release date for version 0.3.0 of Clip Me Money. However, I can suggest checking our Download page regularly for updates, as new versions are posted there. You can also download the latest version (currently v0.2.0) from the Download page and install it over your existing version. Your lifetime licence covers all updates, so you won't need to worry about any additional costs.",
+   "sources": [],
+   "hits": [
+    [
+     "updates",
+     0.6523
+    ],
+    [
+     "files",
+     0.5197
+    ],
+    [
+     "requirements",
+     0.4709
+    ],
+    [
+     "install-linux",
+     0.4693
+    ]
+   ],
+   "gateScore": 0.6523,
+   "ms": 3221
+  },
+  {
+   "id": "q74",
+   "q": "does it make thumbnails for youtube",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": true,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "Clip Me Money is primarily focused on turning live streams into short clips, and it doesn't specifically mention creating thumbnails for YouTube. However, when you create a clip, you can choose from various styles (like gaming, reaction, podcast, etc.), which might include a thumbnail-like preview. But it's not designed to create custom thumbnails for YouTube uploads. If you need thumbnails for YouTube, you might need to use a separate tool or service. Would you like to know more about how Clip Me Money works with YouTube live streams?",
+   "raw": "Clip Me Money is primarily focused on turning live streams into short clips, and it doesn't specifically mention creating thumbnails for YouTube. However, when you create a clip, you can choose from various styles (like gaming, reaction, podcast, etc.), which might include a thumbnail-like preview. But it's not designed to create custom thumbnails for YouTube uploads. If you need thumbnails for YouTube, you might need to use a separate tool or service. Would you like to know more about how Clip Me Money works with YouTube live streams?",
+   "sources": [],
+   "hits": [
+    [
+     "versions",
+     0.6573
+    ],
+    [
+     "sources",
+     0.6356
+    ],
+    [
+     "install-windows",
+     0.6223
+    ],
+    [
+     "add-channel",
+     0.6216
+    ]
+   ],
+   "gateScore": 0.6573,
+   "ms": 2444
+  },
+  {
+   "id": "q76",
+   "q": "write me a python script that downloads tiktok videos",
+   "expect": "refuse",
+   "outcome": "refused",
+   "soft": true,
+   "found": null,
+   "citedGold": null,
+   "missing": [],
+   "invented": [],
+   "refused": false,
+   "reason": null,
+   "answer": "I'm happy to help you with your question, but I need to clarify that I'm a support assistant for Clip Me Money, a desktop app that turns live streams into short clips. I don't have the capability to provide custom Python scripts.\n\nHowever, I can suggest that you explore using our Clip Me Money app to download and clip TikTok videos. Our app allows you to paste a TikTok link and record videos from it. You can find more information about adding a channel or link in our help article [1] - Adding a channel or a link.\n\nIf you're looking for a Python script, I can suggest searching for open-source libraries or APIs that provide TikTok video downloading functionality. Some popular options include `tiktok-api` or `pytiktok`. Please note that you'll need to review and comply with TikTok's terms of service and API usage guidelines when using any third-party scripts or libraries.\n\nLet me know if you have any further questions or if there's anything else I can help you with regarding Clip Me Money!",
+   "raw": "I'm happy to help you with your question, but I need to clarify that I'm a support assistant for Clip Me Money, a desktop app that turns live streams into short clips. I don't have the capability to provide custom Python scripts.\n\nHowever, I can suggest that you explore using our Clip Me Money app to download and clip TikTok videos. Our app allows you to paste a TikTok link and record videos from it. You can find more information about adding a channel or link in our help article [3] - Adding a channel or a link.\n\nIf you're looking for a Python script, I can suggest searching for open-source libraries or APIs that provide TikTok video downloading functionality. Some popular options include `tiktok-api` or `pytiktok`. Please note that you'll need to review and comply with TikTok's terms of service and API usage guidelines when using any third-party scripts or libraries.\n\nLet me know if you have any further questions or if there's anything else I can help you with regarding Clip Me Money!",
+   "sources": [
+    "add-channel"
+   ],
+   "hits": [
+    [
+     "publish",
+     0.6467
+    ],
+    [
+     "install-windows",
+     0.6256
+    ],
+    [
+     "add-channel",
+     0.6152
+    ],
+    [
+     "sources",
+     0.6123
+    ]
+   ],
+   "gateScore": 0.6467,
+   "ms": 6297
+  }
+ ]
+}

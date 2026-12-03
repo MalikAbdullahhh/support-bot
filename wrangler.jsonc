@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "support-bot",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "observability": { "enabled": true },
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "ai": { "binding": "AI" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "support-bot", "database_id": "dbaffcbf-3ef8-4d12-a3e6-a73b66895b81" }
+  ],
+  "ratelimits": [
+    { "name": "RL", "namespace_id": "4307", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "vars": { "DAILY_CAP": "1500" },
+  "routes": [{ "pattern": "supportbot.abdullahmalik.work", "custom_domain": true }]
+}

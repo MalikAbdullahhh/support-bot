@@ -1,0 +1,22 @@
+{
+  "name": "support-bot",
+  "version": "1.0.0",
+  "description": "A support bot that answers from your docs with sources, says \"I don't know\" when the docs don't cover it, and an eval that proves both.",
+  "scripts": {
+    "kb": "node scripts/build-kb.mjs",
+    "golden": "node scripts/make-golden.mjs",
+    "eval": "node scripts/eval.mjs && node scripts/regrade.mjs",
+    "typecheck": "tsc -p .",
+    "deploy": "tsc -p . && wrangler deploy",
+    "dev": "wrangler dev",
+    "regrade": "node scripts/regrade.mjs"
+  },
+  "author": "Abdullah Malik (https://abdullahmalik.work)",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "typescript": "^7.0.2"
+  }
+}

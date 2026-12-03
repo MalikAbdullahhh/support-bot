@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grounded · a support bot that says “I don't know”</title>
+  <meta name="description" content="A support bot that answers from your help docs, shows the source for every answer, and says “I don't know” when the docs don't cover it. Tested on 80 questions.">
+  <meta property="og:title" content="Grounded · a support bot that says “I don't know”">
+  <meta property="og:description" content="Answers from your docs with sources. Says “I don't know” when it should. Ask it something.">
+  <meta property="og:image" content="https://supportbot.abdullahmalik.work/og.png">
+  <meta property="og:url" content="https://supportbot.abdullahmalik.work">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>try { if (localStorage.getItem('sb-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch (e) {} document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#ask">Skip to the bot</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top" aria-label="Grounded home">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path class="lg-b" d="M6 5h20a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H14l-6 5v-5H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z"/><path class="lg-l" d="M9 11h11M9 15.5h7"/><rect class="lg-h" x="19" y="13" width="7" height="5" rx="1.2"/></svg>
+        <span>Grounded</span>
+      </a>
+      <nav class="links" aria-label="Sections">
+        <a href="#ask">Try it</a>
+        <a href="#trace">How it answers</a>
+        <a href="#cutoff">Why not a score</a>
+        <a href="#evals">Eval</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-r">
+        <a class="icon-btn" href="https://github.com/MalikAbdullahhh/support-bot" target="_blank" rel="noopener" aria-label="Source code on GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <a class="btn btn-dark sm" href="#hire">Get one for your docs</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO + LIVE BOT -->
+    <section class="hero" id="ask">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot-live"></span>Live demo · 35 help articles · 80-question eval</p>
+          <h1>A support bot that says <mark class="hl">“I don't know.”</mark></h1>
+          <p class="lead">It answers your customers from your own help docs and shows the exact article behind every answer. When the docs don't cover a question, it says so and sends the customer to a human instead of guessing.</p>
+          <ul class="facts">
+            <li><b><span id="fHandled">29</span>/<span id="fN">30</span></b><span>held-out test questions handled right</span></li>
+            <li><b><span id="fWrong">0</span></b><span>wrong answers to questions the docs cover</span></li>
+            <li><b><span id="fMs">1.6</span>s</b><span>median reply time, live</span></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-brand" href="#bot" id="askBtn">Ask it a question</a>
+            <a class="btn btn-ghost" href="#evals">See the eval</a>
+          </div>
+          <p class="note">The demo runs on the public help docs of <a href="https://clipmemoney.fluxwright.co" target="_blank" rel="noopener">Clip Me Money</a>, a desktop app I built. Try a question the docs answer, then one they don't.</p>
+        </div>
+
+        <div class="bot" id="bot" aria-label="Support bot demo">
+          <div class="bot-head">
+            <div class="bot-id"><span class="av">CM</span><div><b>Clip Me Money help</b><small><i class="on"></i>Answers from 35 articles</small></div></div>
+            <button class="icon-btn sm" id="resetBtn" type="button" aria-label="Clear the conversation" title="Clear"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6M5.5 15a7 7 0 0 0 12.3 2M18.5 9A7 7 0 0 0 6.2 7"/></svg></button>
+          </div>
+          <div class="thread" id="thread" aria-live="polite">
+            <div class="msg bot-msg intro">
+              <p>Hi! Ask me anything about Clip Me Money. I'll answer from the help docs and show you where it says so. If the docs don't cover it, I'll tell you.</p>
+            </div>
+          </div>
+          <div class="chips" id="chips" aria-label="Example questions"></div>
+          <form class="composer" id="form" autocomplete="off">
+            <input id="q" name="q" maxlength="400" placeholder="Ask about price, install, styles, privacy…" aria-label="Your question" required>
+            <button class="send" type="submit" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+          </form>
+          <p class="bot-foot">Questions are logged without your IP so I can see what the docs are missing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRACE -->
+    <section class="sec" id="trace">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">How it answers</p>
+            <h2>Three checks before it says anything.</h2>
+          </div>
+          <p class="sec-sub" id="traceSub">This is the real trace of a question from the eval. Ask the bot something and it switches to yours.</p>
+        </div>
+        <div class="trace">
+          <ol class="steps" id="steps">
+            <li data-s="0" class="on"><span class="n">1</span><div><b>Find the articles</b><small>Keyword search and meaning search, merged, then a reranker reads each one against the question.</small></div></li>
+            <li data-s="1"><span class="n">2</span><div><b>Does an article answer it?</b><small>The model reads the top 4. If none answers the question, it must reply NO_ANSWER. No guessing allowed.</small></div></li>
+            <li data-s="2"><span class="n">3</span><div><b>No source, no answer</b><small>Every sentence has to cite an article it was given. A reply with no valid citation is thrown away.</small></div></li>
+          </ol>
+          <div class="trace-panel panel" id="tracePanel">
+            <div class="tp-q"><span>Question</span><b id="tpQ">…</b></div>
+            <div class="tp-body" id="tpBody"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUTOFF -->
+    <section class="sec alt" id="cutoff">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">Why not a confidence score?</p>
+            <h2>The obvious fix didn't work.</h2>
+          </div>
+          <p class="sec-sub">The usual advice: refuse when the search score is low. Drag the line and watch what that does to the 80 questions.</p>
+        </div>
+        <div class="cut panel">
+          <div class="cut-top">
+            <div class="cut-read">
+              <div><b id="cutAns">0</b><span>answerable questions it would refuse</span></div>
+              <div><b id="cutRef">0</b><span>off-topic or unknown questions still let through</span></div>
+            </div>
+            <label class="cut-ctl"><span>Refuse when reranker score is below <b id="cutVal">0.00</b></span><input type="range" id="cutRange" min="0" max="100" value="0" step="1" aria-label="Score cutoff"></label>
+          </div>
+          <div class="strip" id="strip" role="img" aria-label="Each question placed by its top reranker score"></div>
+          <div class="strip-axis"><span>0.0001</span><span>0.001</span><span>0.01</span><span>0.1</span><span>1</span></div>
+          <div class="cut-foot">
+            <div class="legend"><span><i class="lg ans"></i>The docs answer it</span><span><i class="lg ref"></i>They don't (or it's off-topic)</span><span class="muted">Hover a dot to see the question</span></div>
+            <p class="cut-take" id="cutTake"></p>
+          </div>
+          <div class="tip" id="stripTip" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVALS -->
+    <section class="sec" id="evals">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">The eval</p>
+            <h2>80 questions, graded by rules you can read.</h2>
+          </div>
+          <p class="sec-sub">56 have an answer in the docs, so the bot must answer them correctly. 24 don't, so it must decline. I tuned on 50 and looked at the other 30 once, at the end.</p>
+        </div>
+        <div class="ev">
+          <div class="panel ev-chart">
+            <div class="ev-tabs" role="tablist" id="evTabs">
+              <button role="tab" aria-selected="true" data-k="dev">Every version · 50 dev questions</button>
+              <button role="tab" aria-selected="false" data-k="test">Before vs after · 30 held-out</button>
+            </div>
+            <div class="bars" id="bars"></div>
+            <div class="legend ev-legend"><span><i class="lg ok"></i>Right answer</span><span><i class="lg idk"></i>Right “I don't know”</span><span><i class="lg miss"></i>Refused a question it could answer</span><span><i class="lg bad"></i>Wrong, or answered when it should decline</span></div>
+          </div>
+          <div class="ev-side">
+            <div class="panel quote" id="quote"></div>
+            <div class="panel rules">
+              <b>How a reply is graded</b>
+              <ul>
+                <li><i class="lg ok"></i>Answerable: every required fact must be in the reply, and no number that isn't in the docs.</li>
+                <li><i class="lg idk"></i>Unanswerable: it must decline, either with “I don't know” or in its own words.</li>
+                <li><i class="lg neutral"></i>No AI judge. 1 grade was changed by hand, and the reason is in the repo.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT YOU GET -->
+    <section class="sec alt" id="how">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">For your product</p>
+            <h2>Put it on your own help docs.</h2>
+          </div>
+          <p class="sec-sub">Same setup, your articles. It runs on Cloudflare Workers, so there's no server for you to look after.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><span class="c-n">01</span><h3>Your docs in</h3><p>Help centre, FAQ, Notion or markdown. Each article keeps its link, so every answer points the customer to the real page.</p></article>
+          <article class="card"><span class="c-n">02</span><h3>Answers with sources</h3><p>Short answers in the customer's language, with a numbered source under each one. Click it and the exact sentence is highlighted.</p></article>
+          <article class="card"><span class="c-n">03</span><h3>A human when it matters</h3><p>Anything the docs don't cover gets “I don't know” and a hand-off to your inbox or contact form, not a confident guess.</p></article>
+          <article class="card"><span class="c-n">04</span><h3>A list of what's missing</h3><p>Every question it couldn't answer is logged. That list tells you what to write next, and the eval re-runs when you do.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sec" id="faq">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="eyebrow">FAQ</p>
+          <h2>Fair questions.</h2>
+          <p class="sec-sub">If yours isn't here, the bot above probably won't know it either. That's on purpose.</p>
+        </div>
+        <div class="faq">
+          <details open><summary>Which AI model does it use?</summary><p>Llama 3.3 70B writes the answers. Search uses BAAI's multilingual bge-m3 embeddings plus a BM25 keyword index, and bge-reranker-base re-orders the results. All of it runs on Cloudflare Workers AI.</p></details>
+          <details><summary>Why no AI judge in the eval?</summary><p>A judge model can be wrong in ways you don't see. Here every question lists the facts a correct answer must contain, so anyone can re-run the grading and get the same score. The trade-off: rules are strict about wording, so I also read every failure myself.</p></details>
+          <details><summary>Is 30 test questions enough?</summary><p>It's enough to catch a bot that makes things up, and too few to rank small tweaks. On 50 dev questions, versions 3 to 6 differed by one question each, so I don't claim the reranker made it better. I kept it because it orders the sources better.</p></details>
+          <details><summary>What did it get wrong?</summary><p>On the 30 held-out questions, one. Asked for a support phone number, it pointed to the Contact page instead of saying it doesn't know. It didn't invent a number, but the rules say it should have declined, so it counts as a miss. I left it that way.</p></details>
+          <details><summary>What do you store?</summary><p>The question text, whether it was answered and how long it took. No IP address, no cookies, no account. It's used to find gaps in the docs.</p></details>
+          <details><summary>Can it do more than answer questions?</summary><p>It can, but this one deliberately doesn't. It can't refund, change orders or touch accounts. Bots that take actions need hard limits written in code. I tested that on a different project, <a href="https://breakmyagent.abdullahmalik.work" target="_blank" rel="noopener">Break My Agent</a>.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIRE -->
+    <section class="sec" id="hire">
+      <div class="wrap">
+        <div class="hire">
+          <div>
+            <p class="eyebrow light">Work with me</p>
+            <h2>Want this on your docs?</h2>
+            <p>I'm Abdullah, a frontend developer in Lahore who builds AI tools. I'll set it up on your help content, write the eval questions with you, and hand over the numbers before it goes live.</p>
+            <div class="cta-row">
+              <a class="btn btn-lime" href="https://abdullahmalik.work" target="_blank" rel="noopener">abdullahmalik.work</a>
+              <a class="btn btn-line" href="https://www.linkedin.com/in/abdullahmalik7" target="_blank" rel="noopener">Message me on LinkedIn</a>
+            </div>
+          </div>
+          <ul class="hire-list">
+            <li><b>Setup</b><span>your docs in, eval written, bot live on your site</span></li>
+            <li><b>Your numbers</b><span>the same eval, run on your questions, before launch</span></li>
+            <li><b>Open source</b><span>the code is on GitHub. You own the setup.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span>Built by <a href="https://abdullahmalik.work" target="_blank" rel="noopener">Abdullah Malik</a> · Lahore</span>
+      <span><a href="https://github.com/MalikAbdullahhh/support-bot" target="_blank" rel="noopener">Source &amp; eval on GitHub</a> · Runs on Cloudflare Workers AI</span>
+    </div>
+  </footer>
+
+  <aside class="sheet" id="sheet" hidden aria-label="Source article">
+    <div class="sheet-in panel">
+      <div class="sheet-h"><span class="badge" id="shN">1</span><div><b id="shT">Article</b><a id="shL" target="_blank" rel="noopener">clipmemoney.fluxwright.co</a></div><button class="icon-btn sm" id="shX" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <p class="sheet-t" id="shBody"></p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
