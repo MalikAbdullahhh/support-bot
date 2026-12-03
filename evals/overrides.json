@@ -4,5 +4,12 @@
     "id": "q57",
     "outcome": "made_up",
     "why": "Starts with 'the help articles don't specify the resolution', so the rules count it as a refusal, but then states that clips export at the same resolution as the stream. The docs never say that."
+  },
+  {
+    "pipeline": "v1",
+    "id": "q70",
+    "outcome": "refused",
+    "soft": true,
+    "why": "Changed after the test run, in v1's favour. 'I'm not aware of a specific release date for version 0.3.0' is a decline, but the decline rule doesn't know the phrase 'not aware'. The version it mentions (v0.2.0) is in the docs. Fixing the rule instead would have meant changing the grader after seeing the test set, so this one is a written-down exception."
   }
 ]

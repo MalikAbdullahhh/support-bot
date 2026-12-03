@@ -10,12 +10,12 @@ A support bot that answers from a set of help articles, cites the article behind
 
 | | Handled right | Wrong answers | Answered when it should have declined |
 |---|---|---|---|
-| v1: embeddings + a plain prompt | 25/30 (83%) | 1 | 4 of 9 |
+| v1: embeddings + a plain prompt | 26/30 (87%) | 1 | 3 of 9 |
 | v6: what runs live | 29/30 (97%) | 0 | 1 of 9 |
 
 The one v6 miss: asked for a support phone number, it pointed to the Contact page instead of saying it doesn't know. It didn't invent a number, but by the rules it should have declined, so it counts as a miss.
 
-Every version on the dev set, with retrieval and latency numbers, is in [results/SUMMARY.md](results/SUMMARY.md). Every reply from every run is in [results/runs/](results/runs/).
+The checks I'd run on any AI feature, with these numbers, are at [supportbot.abdullahmalik.work/evals](https://supportbot.abdullahmalik.work/evals). Every version on the dev set, with retrieval and latency numbers, is in [results/SUMMARY.md](results/SUMMARY.md). Every reply from every run is in [results/runs/](results/runs/).
 
 ## How it answers
 
@@ -37,7 +37,7 @@ The usual advice is to refuse when the search score is low. On these 80 question
   - an answer must contain the required facts;
   - an answer must not contain any number that isn't in the articles it read;
   - an unanswerable question must be declined.
-- One grade was changed by hand after reading the reply. It's listed with the reason in [evals/overrides.json](evals/overrides.json).
+- Two grades were changed by hand after reading the replies, both for v1. They're listed with the reasons in [evals/overrides.json](evals/overrides.json). One was found after the test run and goes in v1's favour.
 
 ```bash
 npm install

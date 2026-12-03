@@ -10,7 +10,7 @@ for (const f of readdirSync(new URL('results/runs/', root)).filter((f) => f.ends
   const run = JSON.parse(readFileSync(url, 'utf8'))
   run.rows = run.rows.map((r) => {
     const o = overrides.find((x) => x.pipeline === run.pipeline && x.id === r.id)
-    return { ...r, ...grade(golden.get(r.id), r), ...(o ? { outcome: o.outcome, soft: false, override: o.why } : {}) }
+    return { ...r, ...grade(golden.get(r.id), r), ...(o ? { outcome: o.outcome, soft: o.soft ?? false, override: o.why } : {}) }
   })
   run.summary = summarize(run.rows)
   writeFileSync(url, JSON.stringify(run, null, 1) + '\n')
